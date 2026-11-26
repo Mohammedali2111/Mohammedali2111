@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://github.com/Mohammedali2111"><img src="https://img.shields.io/badge/GitHub-Mohammedali2111-181717?style=flat-square&logo=github" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/mohammed-ali-2432a4331"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mohammed-ali-kaja-mohideen-2432a4331"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
   <img src="https://komarev.com/ghpvc/?username=Mohammedali2111&style=flat-square&color=70A5FD" alt="Profile views">
 </p>
 
